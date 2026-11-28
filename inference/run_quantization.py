@@ -26,7 +26,7 @@ _PROMPT_TEMPLATE: str | None = None
 def _get_prompt_template() -> str:
     global _PROMPT_TEMPLATE
     if _PROMPT_TEMPLATE is None:
-        _PROMPT_TEMPLATE = (Path(__file__).parent / "prompt.md").read_text()
+        _PROMPT_TEMPLATE = (Path(__file__).resolve().parent.parent / "prompt.md").read_text()
     return _PROMPT_TEMPLATE
 
 
